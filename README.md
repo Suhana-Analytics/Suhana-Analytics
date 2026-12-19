@@ -1,5 +1,5 @@
-Hi, I'm Suhana Aralikatti 👋
-Aspiring Data Analyst · Final-year BCA student · Hubli, Karnataka
+Hi, I'm Suhana Aralikatti 👋<br>
+Aspiring Data Analyst · Final-year BCA student · Hubli, Karnataka<br>
 I turn raw data into clear answers using SQL, Power BI and Excel.
 
 LinkedIn:www.linkedin.com/in/suhana-aralikatti<br>
