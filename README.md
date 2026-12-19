@@ -2,7 +2,7 @@ Hi, I'm Suhana Aralikatti 👋
 Aspiring Data Analyst · Final-year BCA student · Hubli, Karnataka
 I turn raw data into clear answers using SQL, Power BI and Excel.
 
-LinkedIn:www.linkedin.com/in/suhana-aralikatti
+LinkedIn:www.linkedin.com/in/suhana-aralikatti<br>
 Email:suhanaaralikatti90@gmail.com
 
 
