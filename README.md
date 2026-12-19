@@ -22,10 +22,23 @@ Email:suhanaaralikatti90@gmail.com
 - **GitHub:** version control and project hosting
 
 
-📁 Featured Projects<br>
-🍕 Pizza Hut Sales Analysis: Sales trends, top-selling items, revenue by category and time	SQL<br>
-☕ Starbucks Nutrition Dashboard: Interactive comparison of calories, sugar and fat across menu items	Power BI<br>
-👥 Monthly HR Dashboard: Headcount, attrition and department-wise KPIs	Excel<br>
+📁 Featured Projects<br><br>
+💰 Sales and Profit Performance Dashboard: 
+
+
+
+<img width="627" height="294" alt="Project" src="https://github.com/user-attachments/assets/bf40cc35-3a00-4923-bb23-5ca215cf9c0b" /><br><br>
+
+☕ Starbucks Nutrition Dashboard: Interactive comparison of calories, sugar and fat across menu items using 	Power BI<br>
+
+
+
+<img width="683" height="377" alt="Cafe_Sales_analysis" src="https://github.com/user-attachments/assets/8616a002-fa5f-485c-8ae3-368b7bff2395" /><br><br>
+
+👥 Monthly HR Dashboard: Headcount, attrition and department-wise KPIs using	Excel<br>
+
+<img width="648" height="435" alt="Monthly HR-Dashboard" src="https://github.com/user-attachments/assets/96673827-63d4-46a7-85fa-8278746807ad" /><br>
+
 
 
 🏅 Certifications<br>
